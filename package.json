@@ -1,0 +1,9 @@
+{
+  "name": "roblox-account-manager-neutralino",
+  "version": "0.1.0",
+  "description": "NeutralinoJS rewrite of Roblox Account Manager (skeleton)",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "license": "MIT"
+}

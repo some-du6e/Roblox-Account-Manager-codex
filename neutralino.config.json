@@ -1,0 +1,16 @@
+{
+  "applicationId": "roblox-account-manager",
+  "defaultMode": "browser",
+  "port": 0,
+  "enableHTTPServer": true,
+  "enableNativeAPI": true,
+  "documentRoot": "resources",
+  "browser": {
+    "mode": "browser",
+    "browser": "chrome"
+  },
+  "cli": {
+    "binary": "npx",
+    "resourcesPath": "/"
+  }
+}
